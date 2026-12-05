@@ -1,0 +1,51 @@
+# ==========================================================
+#  STM32 / Keil MDK 工程
+#  task7 / task7-USB / task8
+# ==========================================================
+
+# ---------- 编译产物(每次编译都会重新生成) ----------
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lnp
+*.dep
+*.sct
+*.lst
+*.iex
+*.htm
+
+# ---------- Keil 用户相关(每台电脑不同, 没必要提交) ----------
+# task7.uvguix.ASUS 这类是窗口布局, 换台电脑就变
+*.uvguix.*
+*.uvoptx.bak
+*.bak
+
+# ---------- 调试器配置(本机生成) ----------
+DebugConfig/
+JLinkLog.txt
+JLinkSettings.ini
+EventRecorderStub.scvd
+
+# ---------- Keil 可选输出目录(以后换配置可能出现) ----------
+Objects/
+Listings/
+
+# ---------- STM32CubeMX 自动备份 ----------
+*.ioc.bak
+
+# ---------- 编辑器 / 操作系统 ----------
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---------- 日志 ----------
+*.log
