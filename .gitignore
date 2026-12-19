@@ -1,0 +1,41 @@
+# Keil MDK build outputs
+**/MDK-ARM/DebugConfig/
+**/MDK-ARM/RTE/
+**/MDK-ARM/Objects/
+**/MDK-ARM/Listings/
+**/MDK-ARM/*/
+**/MDK-ARM/*.uvguix.*
+**/MDK-ARM/*.uvoptx
+**/MDK-ARM/*.scvd
+**/MDK-ARM/*.iex
+
+# CubeMX generated metadata
+**/.mxproject
+
+# Compiler / linker build artifacts
+*.o
+*.obj
+*.d
+*.dep
+*.crf
+*.axf
+*.elf
+*.hex
+*.bin
+*.lnp
+*.map
+*.lst
+*.sct
+*.htm
+*.build_log.htm
+*.bak
+*.tmp
+*.log
+
+# Editor / IDE / OS files
+.idea/
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
