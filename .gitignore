@@ -1,0 +1,35 @@
+# Keil MDK build outputs.
+# Keep the CRCs library because it lives inside the build directory and is source code.
+task12/MDK-ARM/task12/*
+!task12/MDK-ARM/task12/CRCs/
+!task12/MDK-ARM/task12/CRCs/**
+
+# Keil user-specific settings / UI state
+*.uvguix.*
+*.uvoptx
+
+# Common build artifacts (in case another build directory appears later)
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.axf
+*.hex
+*.bin
+*.elf
+*.sct
+*.lnp
+*.dep
+*.build_log.htm
+*.bak
+
+# IDE, Python, and OS generated files
+.vscode/
+.idea/
+.vs/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+Desktop.ini
